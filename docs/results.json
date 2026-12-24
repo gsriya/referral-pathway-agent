@@ -1,0 +1,37 @@
+{
+  "referrals": 400,
+  "planted_errors": 80,
+  "caught": 80,
+  "recall": 1.0,
+  "false_handoffs": 0,
+  "auto_booked": 320,
+  "handoff_reasons": {
+    "repeat_dna": 14,
+    "missing_field": 15,
+    "already_seen": 13,
+    "bad_nhs_number": 11,
+    "duplicate": 19,
+    "wrong_specialty": 8
+  },
+  "bad_bookings_without_checks": 80,
+  "bad_bookings_with_agent": 0,
+  "already_past_target_today": 92,
+  "audit_entries": 720,
+  "policies": {
+    "fifo": {
+      "new_breaches": 17,
+      "new_breaches_2ww_urgent": 9,
+      "avg_days_to_slot_already_breached": 7.4
+    },
+    "clinical": {
+      "new_breaches": 20,
+      "new_breaches_2ww_urgent": 4,
+      "avg_days_to_slot_already_breached": 5.0
+    },
+    "save_targets": {
+      "new_breaches": 0,
+      "new_breaches_2ww_urgent": 0,
+      "avg_days_to_slot_already_breached": 23.3
+    }
+  }
+}
